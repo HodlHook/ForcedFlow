@@ -1,10 +1,19 @@
-# ForcedFlow
+```
+███████╗ ██████╗ ██████╗  ██████╗███████╗██████╗ ███████╗██╗      ██████╗ ██╗    ██╗
+██╔════╝██╔═══██╗██╔══██╗██╔════╝██╔════╝██╔══██╗██╔════╝██║     ██╔═══██╗██║    ██║
+█████╗  ██║   ██║██████╔╝██║     █████╗  ██║  ██║█████╗  ██║     ██║   ██║██║ █╗ ██║
+██╔══╝  ██║   ██║██╔══██╗██║     ██╔══╝  ██║  ██║██╔══╝  ██║     ██║   ██║██║███╗██║
+██║     ╚██████╔╝██║  ██║╚██████╗███████╗██████╔╝██║     ███████╗╚██████╔╝╚███╔███╔╝
+╚═╝      ╚═════╝ ╚═╝  ╚═╝ ╚═════╝╚══════╝╚═════╝ ╚═╝     ╚══════╝ ╚═════╝  ╚══╝╚══╝
+```
 
 Terminal cockpit for Hyperliquid positioning intelligence: cohort rankings,
 forward-looking positioning maps, and a mechanical flow engine (liquidation
 cascades, stop sweeps, cross-margin contagion) — rendered as charts directly
 in your terminal with [Textual](https://textual.textualize.io) + plotext.
 Installed as the `hypertui` command (the package's original working name).
+
+![Positioning Map](assets/positioning-map.png)
 
 **What it is.** A read-first dashboard over the engine's on-disk output. It
 never trades and never touches funds — it renders `ranker_output.json`,
@@ -19,9 +28,9 @@ The TUI turns that into five screens you scan in under a minute.
 
 ## Screenshots
 
-| Rankings | Positioning Map | Flow Engine |
-|---|---|---|
-| [![Rankings](assets/rankings.png)](assets/rankings.png) | [![Positioning Map](assets/positioning-map.png)](assets/positioning-map.png) | [![Flow Engine](assets/flow-engine.png)](assets/flow-engine.png) |
+| Rankings | Flow Engine |
+|---|---|
+| [![Rankings](assets/rankings.png)](assets/rankings.png) | [![Flow Engine](assets/flow-engine.png)](assets/flow-engine.png) |
 
 `hypertui/engine/` is a **self-contained fork** of a larger Hyperliquid
 research project's positioning engine: the full `positioning` package plus
