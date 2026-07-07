@@ -1,0 +1,26 @@
+# Secrets — never commit these. See README "API keys" for where they go.
+hypertrackerAPI.md
+hypertrackerAPIkey.md
+nansenAPIkey.md
+.env
+.env.*
+
+# Python
+hypertui.egg-info/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Engine output (regenerated locally; contains your own trading research data)
+data/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/

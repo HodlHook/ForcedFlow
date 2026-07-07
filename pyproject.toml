@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hypertui"
+version = "0.1.0"
+description = "Terminal UI for the Hyperliquid positioning-intelligence engine"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "requests>=2.31",
+    "textual>=0.80",
+    "plotext>=5.2",
+    "textual-plotext>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+hypertui = "hypertui.app:main"
+forcedflow = "hypertui.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hypertui*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
